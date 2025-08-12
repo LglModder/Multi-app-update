@@ -1,9 +1,11 @@
 {
-    "Title": "Update Available⚡",
-    "versionCode": "30500",
-    "versionName": "3.5.0",
-    "updateSize": "100 MB",
-    "releaseDate": "May 5, 2025",
-    "Msg": "🎉 What's New:\n• Improved user interface\n• Added new features\n• Bug fixes and performance improvements\n• Enhanced security",
-    "downloadLink": "Your Link Here"
-}￼Enter
+  "ModsLabs_update": [
+    {
+      "version": "3.1.0",
+      "title": "New Update Available!",
+      "description": "Bug fixes and performance improvements.",
+      "download_link": "https://t.me/ModsLabs/53",
+      "cancelable": false
+    }
+  ]
+}
